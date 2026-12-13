@@ -1,0 +1,42 @@
+KIVILCIM — ÜCRETSİZ TÜRKÇE OKUMA KÜTÜPHANESİ
+Sürüm 2 · 14 Aralık 2026
+
+İÇERİK
+22 kitap odağı + 14 kaynaklı konu dosyası = 36 okuma.
+Okuma metinleri, eleştirel notlar ve soru-cevaplarla toplam 7.220 kelime.
+6 okuma rotası, kitap/yazar/metin araması, konu/tür/okuma durumu filtreleri.
+Kaydetme, kişisel koleksiyonlar, notlar, günlük en fazla 10 okunmamış seçimi.
+Bu sürüm Türkçedir. Eski kısa TR/EN kartların yerine yeni kütüphane hazırlanmıştır.
+Kitap içerikleri seçili fikir, tema ve eşlikçi incelemelerdir; tam kitap özetleri değildir.
+Her okumada kaynak bağlantısı ve kullanılan kaynağa erişim düzeyi belirtilir.
+1001 Tablo / Kitap / Film serilerinin maddeleri bu sürüme dahil değildir.
+
+HEMEN AÇ
+Paket içindeki index.html dosyasını tarayıcıda açabilirsin.
+Ayrıca teslim edilen Kivilcim.html tek dosyalı sürümünü bağımsız açabilirsin.
+Dosyadan açıldığında notların saklanması tarayıcının yerel dosya politikasına bağlıdır.
+Düzenli kullanım için HTTPS üzerinde yayımlanan sürümü kullan ve yedek al.
+
+GITHUB PAGES İLE ÜCRETSİZ YAYIN
+1. GitHub hesabında public (herkese açık) bir repository oluştur.
+2. Bu klasörün içindeki dosyaları repository köküne yükle.
+   index.html doğrudan kökte olmalı; yalnızca zip dosyasını yüklemek yetmez.
+3. Settings > Pages > Build and deployment bölümünde
+   Deploy from a branch seç; main branch ve / (root) klasörünü seçerek kaydet.
+4. GitHub'ın gösterdiği github.io adresini aç.
+   Özel alan adı satın almak gerekmez. Ücretli plan veya API anahtarı gerekmez.
+Bu teslim sırasında site dış bir hizmete yayımlanmamıştır.
+
+KAYIT VE ÇEVRİMDIŞI KULLANIM
+Veriler yalnızca kullanılan tarayıcıda tutulur; hesap ve otomatik senkronizasyon yoktur.
+Ayarlar ve yedek ekranından JSON yedeği indir; başka cihazda aynı ekranla yükle.
+Yedek yüklemek mevcut v2 kayıtlarının yerini alır ve önce onay ister.
+v1 verileri silinmez, ancak eski kart kimlikleri yeni içeriklerle eşleşmediğinden aktarılmaz.
+HTTPS veya localhost üzerinden ilk açılışta statik içerik önbelleğe alınır.
+Kaynak bağlantılarına erişim internet gerektirir. Yeni içerik otomatik üretilmez.
+
+İÇERİK GÜNCELLEME
+İçerik cards.js, arayüz app.js, görünüm style.css içinde bulunur.
+Yeni içerikte benzersiz id kullan, related alanındaki kimlikleri doğrula.
+Güncellemede sw.js içindeki CACHE sürümünü artır.
+Dış kütüphane, ücretli font, analitik izleyici veya harici yapay zekâ servisi yoktur.
